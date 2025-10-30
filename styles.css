@@ -1,0 +1,211 @@
+/* ======== ESTILOS GENERALES ======== */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F5F7FA;
+    color: #222;
+}
+
+/* Encabezado */
+header {
+    background-color: #0A1F44;
+    color: #00BFFF;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 32px;
+    letter-spacing: 1px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+/* Navegación */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FFFFFF;
+    padding: 12px 30px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #0A1F44;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #007BFF;
+}
+
+/* Buscador */
+nav form {
+    display: flex;
+    gap: 8px;
+}
+
+nav input[type="search"] {
+    padding: 6px 10px;
+    border: 1px solid #CCC;
+    border-radius: 5px;
+}
+
+nav input[type="submit"] {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 6px 12px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+nav input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+/* Contenido principal */
+main {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 30px;
+    gap: 25px;
+}
+
+/* Artículo */
+article {
+    flex: 3;
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+article h2 {
+    color: #0A1F44;
+    text-align: center;
+}
+
+article h3 {
+    color: #007BFF;
+    margin-top: 25px;
+}
+
+/* ======== CARRUSEL ======== */
+.carousel {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    margin: 20px 0;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+.carousel__viewport {
+    overflow: hidden;
+}
+
+.carousel__track {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.carousel__slide {
+    min-width: 100%;
+}
+
+.carousel__slide img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+/* Botones */
+.carousel__btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(10, 31, 68, 0.8);
+    color: #fff;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 10px 15px;
+    border-radius: 50%;
+    transition: background 0.3s;
+    z-index: 10;
+}
+
+.carousel__btn:hover {
+    background-color: #007BFF;
+}
+
+.carousel__btn--prev {
+    left: 15px;
+}
+
+.carousel__btn--next {
+    right: 15px;
+}
+
+/* Indicadores */
+.carousel__nav {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+}
+
+.carousel__nav button {
+    width: 12px;
+    height: 12px;
+    background-color: rgba(255,255,255,0.6);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.carousel__nav button.active {
+    background-color: #007BFF;
+}
+
+/* ======== ASIDE ======== */
+aside {
+    flex: 1;
+    background-color: #0A1F44;
+    color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+aside h2 {
+    color: #00BFFF;
+}
+
+aside ul li a {
+    color: #E0E0E0;
+    text-decoration: none;
+}
+
+aside ul li a:hover {
+    color: #00BFFF;
+}
+
+/* ======== FOOTER ======== */
+footer {
+    background-color: #0A1F44;
+    color: #FFF;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
